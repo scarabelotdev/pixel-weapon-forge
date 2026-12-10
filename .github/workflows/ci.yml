@@ -14,8 +14,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Pillow
-        run: pip install pillow
+      - name: Install Pillow & NumPy
+        run: pip install pillow numpy
       - name: Verify asset invariants & run 38 unit tests
         run: |
           python verify_assets.py
